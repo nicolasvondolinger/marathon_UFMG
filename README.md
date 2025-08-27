@@ -1,1 +1,1 @@
-# marathon_UFMG
+# Marathon UFMG - Competitive Programming
